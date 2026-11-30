@@ -53,8 +53,9 @@ Các request POST/DELETE cần gửi header `X-CSRF-Token`, lấy token từ end
 
 ## Hướng dẫn triển khai hosting
 
-- [cPanel và WordPress](docs/CPANEL-WORDPRESS.md): triển khai ứng dụng trên cPanel, đặt cùng hosting với WordPress bằng subdomain hoặc thư mục con, và lưu ý về xác thực WordPress.
-- [DirectAdmin / WorldSpace](docs/DEPLOYMENT.md): cài đặt PHP + MySQL, upload React build và cấu hình API trên shared hosting.
+- [WordPress.com (không dùng cPanel/DirectAdmin)](docs/WORDPRESS-COM.md): giải thích giới hạn managed hosting và cách dùng host riêng cho ứng dụng, liên kết từ WordPress.com.
+- [cPanel và WordPress self-hosted](docs/CPANEL-WORDPRESS.md): cài trên cPanel và dùng chung hosting với WordPress.
+- [DirectAdmin / WorldSpace](docs/DEPLOYMENT.md): cài đặt PHP + MySQL trên shared hosting.
 - [PHP + MySQL (hướng dẫn tổng quát)](docs/DEPLOYMENT-PHP-MYSQL.md)
 - [ASP.NET Core / IIS](docs/DEPLOYMENT-ASPNET.md): dành cho trường hợp chuyển backend sang .NET; mã PHP hiện tại không chạy trực tiếp trên IIS như ứng dụng ASP.NET.
 
